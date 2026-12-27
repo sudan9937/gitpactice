@@ -1,1 +1,2 @@
-def calc
+def calculator():
+    pass
